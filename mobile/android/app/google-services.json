@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "232169300780",
+    "project_id": "electronicstore-b6a32",
+    "storage_bucket": "electronicstore-b6a32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232169300780:android:62aafd33fe03abea198289",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "232169300780-tkdjgropelshd6ct0f2kvv4ugmjo6ocu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mobile",
+            "certificate_hash": "ad3c661eea8a5873f70fc9ddaebd90f41f674ed4"
+          }
+        },
+        {
+          "client_id": "232169300780-4ita9bnobqotm6rhlk6f4cv4obonv37r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm3KvlfNeyYUY8ARXNvnSfKPAbUwPqyno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "232169300780-4ita9bnobqotm6rhlk6f4cv4obonv37r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

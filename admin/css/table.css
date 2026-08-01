@@ -1,0 +1,11 @@
+table{
+    background:white;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+.btn-sm{
+    margin-right:5px;
+}

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Kategori</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/table.css">
+
+</head>
+
+<body>
+
+    <div class="d-flex">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h3 class="text-center mt-3">
+                Electronic Store
+            </h3>
+
+            <hr>
+
+            <ul class="nav flex-column">
+
+                <li class="nav-item">
+                    <a href="../dashboard.html" class="nav-link">
+                        <i class="bi bi-speedometer2"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="categories.html" class="nav-link active">
+                        <i class="bi bi-tags"></i>
+                        Kategori
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">
+                        <i class="bi bi-box-seam"></i>
+                        Produk
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="orders.html" class="nav-link">
+                        <i class="bi bi-cart"></i>
+                        Order
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="payments.html" class="nav-link">
+                        <i class="bi bi-credit-card"></i>
+                        Pembayaran
+                    </a>
+                </li>
+
+                <li class="nav-item mt-5">
+                    <a href="#" class="nav-link text-danger" id="logoutBtn">
+                        <i class="bi bi-box-arrow-right"></i>
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Content -->
+        <div class="content container-fluid p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                <h2>Data Kategori</h2>
+
+                <button type="button" class="btn btn-primary" id="btnTambahKategori">
+
+                    <i class="bi bi-plus-circle"></i>
+                    Tambah Kategori
+
+                </button>
+
+            </div>
+
+            <table class="table table-bordered table-hover">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th width="80">No</th>
+
+                        <th>Nama Kategori</th>
+
+                        <th width="180">Aksi</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="categoryTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="categoryModal" tabindex="-1">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">
+
+                        Tambah Kategori
+
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <input type="text" id="categoryName" class="form-control" placeholder="Masukkan nama kategori">
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+
+                        Batal
+
+                    </button>
+
+                    <button type="button" class="btn btn-primary" id="saveCategory">
+
+                        Simpan
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Config -->
+    <script src="../js/config.js"></script>
+
+    <!-- Categories -->
+    <script src="../js/categories.js"></script>
+
+</body>
+
+</html>
